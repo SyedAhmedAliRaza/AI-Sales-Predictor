@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+venv/
+ml_api/venv/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+frontend/.next/
+out/
+build/
+
+# Python cache & bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Databases
+*.db
+frontend/sales_predictor.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime pickle models (optional runtime outputs)
+ml_api/poly_converter_v2.pkl
+ml_api/poly_model_v2.pkl
+
+# Logs & OS specific
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+frontend/next-env.d.ts
